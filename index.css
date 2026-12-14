@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-navy: #0F2C59;
+  --color-brand-sky: #0284C7;
+  --color-brand-teal: #0D9488;
+  --color-emergency-red: #BA1A1A;
+  --color-success: #006A61;
+  --color-warning: #B45309;
+
+  --color-light-primary: #0F2C59;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #D8E2FF;
+  --color-light-on-primary-container: #001A41;
+  --color-light-secondary: #006398;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #CCE5FF;
+  --color-light-on-secondary-container: #001D31;
+  --color-light-tertiary: #006A61;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #B3FFF3;
+  --color-light-on-tertiary-container: #00201D;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #410002;
+  --color-light-background: #FAF9FD;
+  --color-light-on-background: #1A1B1F;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #EFEDF2;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F4F3F7;
+  --color-light-surface-container: #EFEDF2;
+  --color-light-surface-container-high: #E9E7EC;
+  --color-light-on-surface: #1A1B1F;
+  --color-light-on-surface-variant: #44474F;
+  --color-light-outline: #747780;
+  --color-light-outline-variant: #C4C6D0;
+
+  --color-dark-primary: #AEC7FD;
+  --color-dark-on-primary: #001A41;
+  --color-dark-primary-container: #132F5D;
+  --color-dark-on-primary-container: #D8E2FF;
+  --color-dark-secondary: #93CCFF;
+  --color-dark-on-secondary: #003351;
+  --color-dark-secondary-container: #004B73;
+  --color-dark-on-secondary-container: #CCE5FF;
+  --color-dark-tertiary: #6BD8CB;
+  --color-dark-on-tertiary: #003732;
+  --color-dark-tertiary-container: #005049;
+  --color-dark-on-tertiary-container: #B3FFF3;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0D131F;
+  --color-dark-on-background: #E3E2E6;
+  --color-dark-surface: #121A2B;
+  --color-dark-surface-dim: #0D131F;
+  --color-dark-surface-container-lowest: #0A0F1A;
+  --color-dark-surface-container-low: #162033;
+  --color-dark-surface-container: #1C2840;
+  --color-dark-surface-container-high: #24324D;
+  --color-dark-on-surface: #E3E2E6;
+  --color-dark-on-surface-variant: #C4C6D0;
+  --color-dark-outline: #8E909A;
+  --color-dark-outline-variant: #374151;
+
+  --font-display: "Gelasio", Georgia, serif;
+  --font-headline: "Gelasio", Georgia, serif;
+  --font-title: "Lato", system-ui, sans-serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 150ms ease-out, color 150ms ease-out;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0284C7;
+    outline-offset: 2px;
+  }
+}
+
+.dh-card-hover {
+  transition: transform 150ms ease-out, border-color 150ms ease-out, background-color 150ms ease-out;
+}
+
+.dh-card-hover:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
